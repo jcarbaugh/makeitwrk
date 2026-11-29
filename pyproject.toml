@@ -1,0 +1,18 @@
+[project]
+name = "makeitwrk"
+version = "0.1.0"
+description = "Read Cakewalk WRK files and convert them to Standard MIDI Files"
+readme = "README.md"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+requires-python = ">=3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
